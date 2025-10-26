@@ -1,0 +1,27 @@
+{
+  "name": "soy-finance-v3-contracts",
+  "version": "1.0.0",
+  "description": "Uniswap V3 Core contracts for Soy Finance",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js"
+  },
+  "dependencies": {
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "@nomiclabs/hardhat-waffle": "^2.0.6",
+    "chai": "^4.3.10",
+    "ethereum-waffle": "^4.0.10",
+    "ethers": "^5.7.2",
+    "hardhat": "^2.19.4"
+  },
+  "keywords": [
+    "uniswap",
+    "v3",
+    "defi",
+    "soy-finance"
+  ],
+  "author": "Soy Finance Team",
+  "license": "BUSL-1.1"
+}
